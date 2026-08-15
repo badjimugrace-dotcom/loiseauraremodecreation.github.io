@@ -3,37 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>L'Oiseau Rare Mode & Création</title>
+    <title>L'Oiseau Rare — Mode & Création</title>
     <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(180deg, #fffbf7, #f9efe5);
+            color: #5a3e2b;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #8b5a2b, #b8860b);
+            color: white;
             text-align: center;
-            background: linear-gradient(135deg, #fdfbfb, #f5e6d3);
-            color: #4a3728;
-            padding: 50px;
-            margin: 0;
+            padding: 50px 20px;
         }
-        h1 { font-size: 2.5em; margin-bottom: 10px; }
-        .sous-titre { font-size: 1.2em; color: #7a5c45; margin-bottom: 40px; }
-        .contenu {
-            max-width: 800px;
-            margin: 0 auto;
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { font-size: 1.2em; opacity: 0.9; }
+        nav {
             background: white;
-            padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
         }
-        footer { margin-top: 50px; font-size: 0.9em; color: #888; }
+        nav a {
+            color: #8b5a2b;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        section { padding: 50px 20px; max-width: 1100px; margin: 0 auto; }
+        h2 {
+            text-align: center;
+            font-size: 2em;
+            color: #8b5a2b;
+            margin-bottom: 40px;
+        }
+        .presentation {
+            text-align: center;
+            font-size: 1.1em;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .galerie {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .carte {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .carte-img {
+            height: 250px;
+            background: #f0e6dc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+        }
+        .carte-texte { padding: 20px; text-align: center; }
+        .contact {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        footer {
+            background: #5a3e2b;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
     </style>
 </head>
 <body>
-    <div class="contenu">
-        <h1>🐦 L'Oiseau Rare</h1>
-        <p class="sous-titre">Mode & Création — L'élégance unique</p>
-        <p>Bienvenue dans mon univers de création !</p>
-        <p>Chaque création est unique, comme un oiseau rare.</p>
-        <p>✨ Bientôt de nouvelles collections ✨</p>
+
+<header>
+    <h1>🐦 L'Oiseau Rare</h1>
+    <p>Mode & Création — L'élégance dans chaque détail</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#creations">Créations</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="accueil" class="presentation">
+    <h2>Bienvenue dans mon univers ✨</h2>
+    <p>Chaque création est unique, comme un oiseau rare. Je façonne des pièces élégantes et authentiques, faites avec passion et amour du détail.</p>
+</section>
+
+<section id="creations">
+    <h2>Mes Créations 🧵</h2>
+    <div class="galerie">
+        <div class="carte">
+            <div class="carte-img">👗</div>
+            <div class="carte-texte">
+                <h3>Collection Élégance</h3>
+                <p>Pièces uniques confectionnées à la main</p>
+            </div>
+        </div>
+        <div class="carte">
+            <div class="carte-img">👜</div>
+            <div class="carte-texte">
+                <h3>Accessoires</h3>
+                <p>Sacs et accessoires uniques</p>
+            </div>
+        </div>
+        <div class="carte">
+            <div class="carte-img">🌸</div>
+            <div class="carte-texte">
+                <h3>Sur Mesure</h3>
+                <p>Vos envies, ma création</p>
+            </div>
+        </div>
     </div>
-    <footer>&copy; 2026 L'Oiseau Rare — Tous droits réservés</footer>
+</section>
+
+<section id="apropos" class="presentation">
+    <h2>À propos 👋</h2>
+    <p>Passionnée par la création, j'ai créé « L'Oiseau Rare » pour partager mon art. Chaque pièce est pensée et confectionnée avec soin.</p>
+</section>
+
+<section id="contact">
+    <h2>Me Contacter 💌</h2>
+    <div class="contact">
+        <p>📧 Email : contact@loiseauraremodecreation.github.io</p>
+        <p>📍 République du Congo</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 L'Oiseau Rare — Mode & Création</p>
+    <p>Fait avec ❤️</p>
+</footer>
+
 </body>
 </html>
